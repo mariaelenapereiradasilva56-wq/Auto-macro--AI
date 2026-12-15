@@ -1,0 +1,27 @@
+{
+  "geode": "v6.1.0",
+  "gd": {
+    "android": "2.2091"
+  },
+  "id": "waveprecision.mobile",
+  "name": "Wave Precision Mobile",
+  "version": "v0.1.0",
+  "developer": "Community project",
+  "description": "Mobile Wave control prototype for Geometry Dash 2.2091.",
+  "settings": {
+    "wave-buff": {
+      "type": "bool",
+      "name": "Wave Buff (prototype toggle)",
+      "description": "UI toggle only; does not alter gameplay physics yet.",
+      "default": false
+    },
+    "touch-adjust": {
+      "type": "int",
+      "name": "Touch adjustment (prototype)",
+      "description": "Reserved for future input timing calibration.",
+      "default": 0,
+      "min": -5,
+      "max": 5
+    }
+  }
+}
